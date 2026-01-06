@@ -1,0 +1,17 @@
+{
+  "short_name": "Portfolio",
+  "name": "Somasekhar - Full Stack Developer Portfolio",
+  "description": "Portfolio showcasing web development expertise in React, Ionic, Node.js, and PostgreSQL",
+  "icons": [
+    {
+      "src": "favicon.png",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#4f46e5",
+  "background_color": "#ffffff",
+  "orientation": "portrait"
+}

@@ -1,0 +1,213 @@
+.projects-content {
+  --padding-start: 16px;
+  --padding-end: 16px;
+}
+
+.projects-intro {
+  padding: 20px 0;
+  text-align: center;
+}
+
+.projects-intro h2 {
+  margin: 0 0 12px 0;
+  color: var(--ion-color-primary);
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.projects-intro p {
+  margin: 0;
+  color: var(--ion-color-medium);
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+.projects-grid {
+  display: grid;
+  gap: 24px;
+  margin: 20px 0;
+}
+
+.project-card {
+  margin: 0;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  overflow: hidden;
+}
+
+.project-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.project-image-container {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.project-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover .project-image {
+  transform: scale(1.05);
+}
+
+.project-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  color: white;
+}
+
+.project-card:hover .project-overlay {
+  opacity: 1;
+}
+
+.overlay-icon {
+  font-size: 2.5em;
+  margin-bottom: 8px;
+}
+
+.overlay-text {
+  font-size: 1.1em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.project-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.project-header ion-card-title {
+  flex: 1;
+  margin: 0;
+  color: var(--ion-color-primary);
+  font-size: 1.4em;
+  font-weight: bold;
+}
+
+.status-chip {
+  flex-shrink: 0;
+}
+
+.project-type {
+  margin: 8px 0 0 0;
+  color: var(--ion-color-medium);
+  font-size: 0.95em;
+  font-weight: 500;
+}
+
+.project-description {
+  line-height: 1.6;
+  color: var(--ion-color-dark);
+  margin-bottom: 20px;
+}
+
+.tech-stack h4 {
+  margin: 0 0 12px 0;
+  color: var(--ion-color-dark);
+  font-size: 1em;
+  font-weight: 600;
+}
+
+.tech-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.project-actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.more-projects-card {
+  margin: 32px 0;
+  text-align: center;
+  background: linear-gradient(135deg, var(--ion-color-primary-tint), var(--ion-color-secondary-tint));
+  color: white;
+}
+
+.more-projects-card ion-card-title {
+  color: white;
+}
+
+.more-projects-card p {
+  color: rgba(255, 255, 255, 0.9);
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .project-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .project-actions {
+    flex-direction: column;
+  }
+  
+  .project-actions ion-button {
+    width: 100%;
+  }
+}
+
+/* Tablet responsive */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .projects-content {
+    --padding-start: 24px;
+    --padding-end: 24px;
+  }
+}
+
+/* Desktop responsive */
+@media (min-width: 1025px) {
+  .projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .projects-content {
+    --padding-start: 32px;
+    --padding-end: 32px;
+  }
+}
+
+/* Large desktop */
+@media (min-width: 1400px) {
+  .projects-content {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}

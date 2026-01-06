@@ -1,0 +1,188 @@
+.skills-content {
+  --padding-start: 16px;
+  --padding-end: 16px;
+}
+
+.skills-intro {
+  padding: 20px 0;
+  text-align: center;
+}
+
+.skills-intro h2 {
+  margin: 0 0 12px 0;
+  color: var(--ion-color-primary);
+  font-size: 2em;
+  font-weight: bold;
+}
+
+.skills-intro p {
+  margin: 0;
+  color: var(--ion-color-medium);
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+.skill-category-card {
+  height: 100%;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.skill-category-card:hover {
+  transform: translateY(-2px);
+}
+
+.category-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.category-icon {
+  font-size: 1.8em;
+}
+
+.category-header ion-card-title {
+  margin: 0;
+  font-size: 1.3em;
+  font-weight: 600;
+}
+
+.skills-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.skill-item {
+  padding: 0;
+}
+
+.skill-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.skill-name {
+  font-weight: 600;
+  color: var(--ion-color-dark);
+  font-size: 1em;
+}
+
+.skill-level-chip {
+  font-size: 0.85em;
+  height: 24px;
+}
+
+.skill-progress {
+  margin-bottom: 8px;
+  height: 6px;
+  border-radius: 3px;
+}
+
+.skill-description {
+  margin: 0;
+  font-size: 0.9em;
+  color: var(--ion-color-medium);
+  line-height: 1.4;
+}
+
+.experience-summary-card {
+  margin: 32px 0;
+  background: linear-gradient(135deg, var(--ion-color-light), var(--ion-color-light-tint));
+}
+
+.philosophy-points {
+  margin-top: 20px;
+  display: grid;
+  gap: 16px;
+}
+
+.philosophy-item {
+  padding: 16px;
+  background: var(--ion-color-step-50);
+  border-radius: 8px;
+  border-left: 4px solid var(--ion-color-primary);
+}
+
+.philosophy-item h4 {
+  margin: 0 0 8px 0;
+  color: var(--ion-color-primary);
+  font-size: 1em;
+  font-weight: 600;
+}
+
+.philosophy-item p {
+  margin: 0;
+  color: var(--ion-color-dark);
+  line-height: 1.5;
+  font-size: 0.95em;
+}
+
+/* Mobile responsive */
+@media (max-width: 768px) {
+  .skills-content {
+    --padding-start: 12px;
+    --padding-end: 12px;
+  }
+  
+  .philosophy-points {
+    grid-template-columns: 1fr;
+  }
+  
+  .skill-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+  
+  .skill-level-chip {
+    align-self: flex-end;
+  }
+}
+
+/* Tablet responsive */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .skills-content {
+    --padding-start: 20px;
+    --padding-end: 20px;
+  }
+  
+  .philosophy-points {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Desktop responsive */
+@media (min-width: 1025px) {
+  .skills-content {
+    --padding-start: 24px;
+    --padding-end: 24px;
+  }
+  
+  .philosophy-points {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Large desktop */
+@media (min-width: 1400px) {
+  .skills-content ion-grid {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+}
+
+/* Dark mode adjustments */
+@media (prefers-color-scheme: dark) {
+  .skill-category-card {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  }
+  
+  .philosophy-item {
+    background: var(--ion-color-step-100);
+  }
+}
